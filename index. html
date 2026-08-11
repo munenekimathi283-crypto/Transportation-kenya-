@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Transportation Kenya</title>
+</head>
+<body>
+  <h1>🚚 Transportation Kenya</h1>
+
+  <h2>Need transport?</h2>
+  <p>Pickup and goods transportation services from Meru County across Kenya.</p>
+
+  <h2>Our Services</h2>
+  <ul>
+    <li>Pickup hire — short & long distance</li>
+    <li>Lorry transport — goods and deliveries</li>
+    <li>Small moves and relocation</li>
+    <li>Farm produce and construction materials</li>
+  </ul>
+
+  <h2>📞 Contact Us</h2>
+  <p>Call or WhatsApp: <strong>0708873978</strong></p>
+
+  <a href="tel:0708873978">📞 Call Now</a>
+  <br><br>
+  <a href="https://wa.me/254708873978">💬 WhatsApp Us</a>
+
+  <p>📍 Based in Meru County — serving customers countrywide.</p>
+</body>
+</html>
